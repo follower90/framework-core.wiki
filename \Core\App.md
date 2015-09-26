@@ -1,4 +1,7 @@
-##\Core\App
+###Description
+Main application class
+It sets user, entry point, requests router params, debug mode, error handlers and launches controller
+
 ###__construct
 Constructs app object with entry point
 Sets application root path and static instance to this.
